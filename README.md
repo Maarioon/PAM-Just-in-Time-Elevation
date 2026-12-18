@@ -1,4 +1,4 @@
-# jit-privileged-access
+# PAM-Just-in-Time-Elevation
 
 No standing administrators. Engineers sign in with a read-only operator identity and **elevate for up to one hour** when they have a reason, with MFA and a ticket ID. Every elevation, and every API call made inside an elevated session, is evaluated in near real time and alerts when it looks wrong.
 

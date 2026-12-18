@@ -19,7 +19,7 @@ provider "aws" {
   default_tags {
     tags = {
       ManagedBy = "terraform"
-      Stack     = "jit-privileged-access"
+      Stack     = "PAM-Just-in-Time-Elevation"
     }
   }
 }
