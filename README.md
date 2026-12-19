@@ -1,5 +1,7 @@
 # PAM-Just-in-Time-Elevation
 
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+
 No standing administrators. Engineers sign in with a read-only operator identity and **elevate for up to one hour** when they have a reason, with MFA and a ticket ID. Every elevation, and every API call made inside an elevated session, is evaluated in near real time and alerts when it looks wrong.
 
 ![Architecture](docs/architecture.svg)
